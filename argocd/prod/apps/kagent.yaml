@@ -10,7 +10,7 @@ spec:
   sources:
     - repoURL: ghcr.io/kagent-dev/kagent/helm
       chart: kagent
-      targetRevision: 1.0.1
+      targetRevision: 1.0.2
       helm:
         releaseName: kagent
         valueFiles:
